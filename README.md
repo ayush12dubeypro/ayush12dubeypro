@@ -169,26 +169,6 @@ My research interests include Artificial Intelligence, Intelligent Systems, Agen
 ---
 
 
-
-## 🏆 Achievements & Certifications
-
-| Certificate | Achievement | Year |
-|:---:|---|:---:|
-| <a href="./assets/quasar-hackathon.png"><img src="./assets/quasar-hackathon.png" width="100"/></a> | 🏆 **Top 60 Nationwide** — Quasar 4.0 National Hackathon | 2025 |
-| <a href="./assets/infotact-assessment.webp.png"><img src="./assets/infotact-assessment.webp.png" width="100"/></a> | 🏅 **Data Science & ML Assessment — Infotact Solutions** <br> **Score:** 42.75/60 (71.3%) <br> **Rank:** 137 | 2026 |
-| <a href="./assets/ibm-skillsbuild.webp.png"><img src="./assets/ibm-skillsbuild.webp.png" width="100"/></a> | 📜 **IBM SkillsBuild — Data Analytics with AI** <br> **Program:** Academic Internship <br> **In collaboration with:** AICTE & BharatCares <br> **Completed:** 19 August 2026 | 2026 |
-| <a href="./assets/uk-india-ai-bootcamp.png"><img src="./assets/uk-india-ai-bootcamp.png" width="100"/></a> | 🎓 **Participant** — UK–India Advanced AI Bootcamp (UK Government) | 2025 |
-| <a href="./assets/fullstack-data-ai-bootcamp.png"><img src="./assets/fullstack-data-ai-bootcamp.png" width="100"/></a> | 📜 **Certification** — Full Stack Data & AI Bootcamp | 2025 |
-| <a href="./assets/postgresql-bootcamp.png"><img src="./assets/postgresql-bootcamp.png" width="100"/></a> | 📜 **Certification** — PostgreSQL Bootcamp: Go From Beginner to Advanced | 2025 |
-| <a href="./assets/aicte-pre-summit.png"><img src="./assets/aicte-pre-summit.png" width="100"/></a> | 🎓 **Participant** — AICTE AI Pre-Summit | 2025 |
-
-*Click any certificate thumbnail to view the full certificate.*
-
----
-
-
-
-
 ## 🛠️ Technical Skills
 
 ### 💻 Programming Languages
@@ -325,6 +305,22 @@ Problem Solving • Critical Thinking • Business Research • Market Research 
 
 ---
 
+
+## 🏆 Achievements & Certifications
+
+| Certificate | Achievement | Year |
+|:---:|---|:---:|
+| <a href="./assets/quasar-hackathon.png"><img src="./assets/quasar-hackathon.png" width="100"/></a> | 🏆 **Top 60 Nationwide** — Quasar 4.0 National Hackathon | 2025 |
+| <a href="./assets/infotact-assessment.webp.png"><img src="./assets/infotact-assessment.webp.png" width="100"/></a> | 🏅 **Data Science & ML Assessment — Infotact Solutions** <br> **Score:** 42.75/60 (71.3%) <br> **Rank:** 137 | 2026 |
+| <a href="./assets/ibm-skillsbuild.webp.png"><img src="./assets/ibm-skillsbuild.webp.png" width="100"/></a> | 📜 **IBM SkillsBuild — Data Analytics with AI** <br> **Program:** Academic Internship <br> **In collaboration with:** AICTE & BharatCares <br> **Completed:** 19 August 2026 | 2026 |
+| <a href="./assets/uk-india-ai-bootcamp.png"><img src="./assets/uk-india-ai-bootcamp.png" width="100"/></a> | 🎓 **Participant** — UK–India Advanced AI Bootcamp (UK Government) | 2025 |
+| <a href="./assets/fullstack-data-ai-bootcamp.png"><img src="./assets/fullstack-data-ai-bootcamp.png" width="100"/></a> | 📜 **Certification** — Full Stack Data & AI Bootcamp | 2025 |
+| <a href="./assets/postgresql-bootcamp.png"><img src="./assets/postgresql-bootcamp.png" width="100"/></a> | 📜 **Certification** — PostgreSQL Bootcamp: Go From Beginner to Advanced | 2025 |
+| <a href="./assets/aicte-pre-summit.png"><img src="./assets/aicte-pre-summit.png" width="100"/></a> | 🎓 **Participant** — AICTE AI Pre-Summit | 2025 |
+
+*Click any certificate thumbnail to view the full certificate.*
+
+---
 
 ### 📈 Contribution Activity
 
