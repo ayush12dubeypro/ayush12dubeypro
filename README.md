@@ -58,6 +58,15 @@
 
 ---
 
+## 🎓 Education
+
+| Institution | Qualification | Academic Score | Duration |
+|---|---|:---:|---|
+| Thakur College of Engineering and Technology | B.Tech – Artificial Intelligence & Data Science | **8.78 CGPA** | 2024 – Present |
+| Veermata Jijabai Technological Institute (VJTI) | Diploma – Electrical Engineering | **91.05%** | 2021 – 2024 |
+| Maharashtra State Board | Secondary School Certificate | **82.40%** | 2020 – 2021 |
+
+---
 
 
 ### 🏅 Achievements & Certifications
