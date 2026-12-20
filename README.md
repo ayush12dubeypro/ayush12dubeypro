@@ -188,46 +188,89 @@ My research interests include Artificial Intelligence, Intelligent Systems, Agen
 
 
 
-### 🛠️ Tech Stack
 
-**Languages**
+## 🛠️ Technical Skills
 
-![Languages](https://skillicons.dev/icons?i=python,java,c,cpp)
+### 💻 Programming Languages
 
+![Python](https://img.shields.io/badge/Python-7DD3FC?style=for-the-badge&logo=python&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-7DD3FC?style=for-the-badge&logo=postgresql&logoColor=black)
+![Java](https://img.shields.io/badge/Java-7DD3FC?style=for-the-badge&logo=openjdk&logoColor=black)
+![C](https://img.shields.io/badge/C-7DD3FC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-7DD3FC?style=for-the-badge&logo=cplusplus&logoColor=black)
 
-### 🤖 AI / ML & Libraries
+### 🤖 Artificial Intelligence & Machine Learning
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="58" title="TensorFlow" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" width="58" title="Keras" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="58" title="NumPy" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="58" title="Pandas" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="58" title="Scikit-learn" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="58" title="Transformers" />
-</p>
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-7DD3FC?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-7DD3FC?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-7DD3FC?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-7DD3FC?style=for-the-badge)
 
-**Database / Vector Stores**
+### 🧠 Generative & Agentic AI
 
-![Databases](https://skillicons.dev/icons?i=mysql,mongodb)
-![FAISS](https://img.shields.io/badge/FAISS-7DD3FC?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-7DD3FC?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-7DD3FC?style=for-the-badge&logo=langchain&logoColor=black)
+![LangGraph](https://img.shields.io/badge/LangGraph-7DD3FC?style=for-the-badge&logo=langgraph&logoColor=black)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7DD3FC?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-7DD3FC?style=for-the-badge)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-7DD3FC?style=for-the-badge)
+![Transformers](https://img.shields.io/badge/Transformers-7DD3FC?style=for-the-badge&logo=huggingface&logoColor=black)
 
-**Cloud**
+### 📚 ML & Data Science Libraries
 
-![Cloud](https://skillicons.dev/icons?i=azure,aws)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-7DD3FC?style=for-the-badge&logo=tensorflow&logoColor=black)
+![Keras](https://img.shields.io/badge/Keras-7DD3FC?style=for-the-badge&logo=keras&logoColor=black)
+![NumPy](https://img.shields.io/badge/NumPy-7DD3FC?style=for-the-badge&logo=numpy&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-7DD3FC?style=for-the-badge&logo=pandas&logoColor=black)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-7DD3FC?style=for-the-badge&logo=scikitlearn&logoColor=black)
 
-**Dev Tools & BI**
+### ⚡ Backend Development & AI Infrastructure
 
-### 🛠️ Dev Tools & BI
+![FastAPI](https://img.shields.io/badge/FastAPI-7DD3FC?style=for-the-badge&logo=fastapi&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-7DD3FC?style=for-the-badge&logo=docker&logoColor=black)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-7DD3FC?style=for-the-badge)
+![Portkey](https://img.shields.io/badge/Portkey-7DD3FC?style=for-the-badge)
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git" width="48"/>
-  <img src="https://skillicons.dev/icons?i=github" width="48"/>
-  <img src="https://skillicons.dev/icons?i=vscode" width="48"/>
-  <img src="./assets/logo/Microsoft-Power-Bi--Streamline-Svg-Logos.svg" width="48"/>
-  <img src="./assets/logo/icons8-tableau-software-48.png" width="48"/>
-  <img src="./assets/logo/Screenshot 2026-07-10 183216.png" width="48"/>
-</p>
+### 🔬 AI Evaluation, Safety & Observability
+
+![RAGAS](https://img.shields.io/badge/RAGAS-7DD3FC?style=for-the-badge)
+![LangSmith](https://img.shields.io/badge/LangSmith-7DD3FC?style=for-the-badge)
+![NeMo Guardrails](https://img.shields.io/badge/NeMo%20Guardrails-7DD3FC?style=for-the-badge&logo=nvidia&logoColor=black)
+![Jina AI](https://img.shields.io/badge/Jina%20AI-7DD3FC?style=for-the-badge)
+![Pydantic Logfire](https://img.shields.io/badge/Pydantic%20Logfire-7DD3FC?style=for-the-badge)
+
+### 🗄️ Databases & Vector Stores
+
+![MySQL](https://img.shields.io/badge/MySQL-7DD3FC?style=for-the-badge&logo=mysql&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-7DD3FC?style=for-the-badge&logo=postgresql&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-7DD3FC?style=for-the-badge&logo=mongodb&logoColor=black)
+![Redis](https://img.shields.io/badge/Redis-7DD3FC?style=for-the-badge&logo=redis&logoColor=black)
+![FAISS](https://img.shields.io/badge/FAISS-7DD3FC?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-7DD3FC?style=for-the-badge)
+![Qdrant](https://img.shields.io/badge/Qdrant-7DD3FC?style=for-the-badge)
+
+### ☁️ Cloud Technologies
+
+![AWS](https://img.shields.io/badge/Amazon%20Web%20Services-7DD3FC?style=for-the-badge)
+
+### ⚙️ Development Tools & Model Serialization
+
+![Git](https://img.shields.io/badge/Git-7DD3FC?style=for-the-badge&logo=git&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-7DD3FC?style=for-the-badge&logo=github&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS%20Code-7DD3FC?style=for-the-badge)
+![Joblib](https://img.shields.io/badge/Joblib-7DD3FC?style=for-the-badge)
+![Pickle](https://img.shields.io/badge/Pickle-7DD3FC?style=for-the-badge)
+
+### 📊 Business Intelligence & Analytics
+
+![Power BI](https://img.shields.io/badge/Power%20BI-7DD3FC?style=for-the-badge)
+![Tableau](https://img.shields.io/badge/Tableau-7DD3FC?style=for-the-badge)
+![Google Looker Studio](https://img.shields.io/badge/Google%20Looker%20Studio-7DD3FC?style=for-the-badge&logo=looker&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power%20Query-7DD3FC?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-7DD3FC?style=for-the-badge)
+
+### 🤝 Professional Skills
+
+Problem Solving • Critical Thinking • Business Research • Market Research • Business Analytics • Team Collaboration • Presentation Skills • Written & Verbal Communication • Networking • Target-Oriented Approach
 
 ---
 
