@@ -177,19 +177,22 @@ Interactive Power BI dashboard for analyzing online course data using Power BI, 
 
 ---
 
-## 💼 Experience
 
-### 🧠 Machine Learning Intern
+## 💼 Professional Experience
+
+### 📊 Data Analytics with AI Intern
 
 <table width="100%">
 <tr>
-<td><strong>Coding Arena</strong></td>
-<td align="right"><strong>Jan 2026 – Mar 2026</strong></td>
+<td><strong>IBM SkillsBuild | AICTE & BharatCares</strong></td>
+<td align="right"><strong>Aug 2026 – Sep 2026</strong></td>
 </tr>
 </table>
 
-- Developed machine learning training content and mentored students on ML concepts and applications.
-- Guided learners through practical implementations of machine learning algorithms and projects.
+- Explored AI-driven data analytics techniques for data analysis and insight generation.
+- Studied model evaluation metrics, including accuracy, precision, and recall, to understand predictive performance.
+
+[![View Certificate](https://img.shields.io/badge/View%20Certificate-7DD3FC?style=for-the-badge&logo=googledrive&logoColor=black)](https://drive.google.com/file/d/1oHUni9-Ie0IvEWeFynLbBaNgwVJ7vPXi/view?usp=drive_link)
 
 ---
 
@@ -198,28 +201,33 @@ Interactive Power BI dashboard for analyzing online course data using Power BI, 
 <table width="100%">
 <tr>
 <td><strong>Zeex.ai (IIT Madras)</strong></td>
-<td align="right"><strong>May 2025 – Jul 2025</strong></td>
+<td align="right"><strong>Feb 2026 – Jun 2026</strong></td>
 </tr>
 </table>
 
 - Conducted market research and supported lead generation for AI-based solutions.
 - Assisted in client outreach, product positioning, and business development activities.
 
+[![View Certificate](https://img.shields.io/badge/View%20Certificate-7DD3FC?style=for-the-badge&logo=googledrive&logoColor=black)](https://drive.google.com/file/d/1U4zcOi8ZUST7wD3gqqJlR1f34alk-cVt/view?usp=drive_link)
+
 ---
 
-### ⚡ Intern
+### ⚡ Electrical Engineering Intern (Diploma)
 
 <table width="100%">
 <tr>
 <td><strong>BEST Undertaking</strong></td>
-<td align="right"><strong>Jun 2024 – Aug 2024</strong></td>
+<td align="right"><strong>Jun 2023 – Jul 2023</strong></td>
 </tr>
 </table>
 
 - Worked on network planning and gained exposure to SCADA systems.
 - Learned about renewable hybrid power systems and power distribution operations.
 
+[![View Certificate](https://img.shields.io/badge/View%20Certificate-7DD3FC?style=for-the-badge&logo=googledrive&logoColor=black)](https://drive.google.com/file/d/1Sq9aql5rEM30FzT5yY7we3ckZ5aw4Rae/view?usp=drive_link)
+
 ---
+
 
 ### 📈 Contribution Activity
 
