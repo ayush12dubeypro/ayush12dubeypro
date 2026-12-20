@@ -144,11 +144,13 @@ Interactive business intelligence dashboard for analyzing online course performa
 
 My research interests include Artificial Intelligence, Intelligent Systems, Agentic AI, Large Language Models and AI-driven real-world applications.
 
+
 ### 📚 Journal Publications
 
 | Certificate | Publication Details |
 |:---:|---|
-| <a href="./assets/research/travelease-ijariie.png"><img src="./assets/research/travelease-ijariie.png" width="150" alt="Journal Publication Certificate"/></a> | **TRAVELEASE: An Intelligent Travel Security and Risk Monitoring System** <br><br> **Journal:** International Journal of Advance Research and Innovative Ideas in Education (IJARIIE) <br> **Volume:** 12, Issue 5, 2026 <br> **Paper ID:** 28899 <br> **ISSN:** 2395-4396 <br><br> **Description:** Research on intelligent travel security, automated risk monitoring and AI-driven emergency assistance. |
+| <a href="./assets/travelease-ijariie.webp.png"><img src="./assets/travelease-ijariie.webp.png" width="150" alt="Journal Publication Certificate"/></a> | **TRAVELEASE: An Intelligent Travel Security and Risk Monitoring System** <br><br> **Journal:** International Journal of Advance Research and Innovative Ideas in Education (IJARIIE) <br> **Volume:** 12, Issue 5, 2026 <br> **Paper ID:** 28899 <br> **ISSN (O):** 2395-4396 <br><br> **Description:** Research on intelligent travel security, automated risk monitoring and AI-driven emergency assistance. |
+
 
 ### 🎤 International Conference Presentations
 
