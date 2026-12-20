@@ -182,63 +182,7 @@ My research interests include Artificial Intelligence, Intelligent Systems, Agen
 
 *Click any thumbnail to view the full certificate.*
 
----
 
-### 🚀 Featured Projects
-
-#### 🧠 Enterprise-Grade Agentic RAG Platform
-
-Production-grade Agentic RAG platform for enterprise document retrieval, built with LangGraph, FastAPI, and Qdrant.
-
-[![View Repository](https://img.shields.io/badge/View%20Repository-7DD3FC?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ayush12dubeypro/Production-Grade-Advanced-Rag)
-
-| Layer | Technology |
-|---|---|
-| Orchestration | LangGraph |
-| API Layer | FastAPI |
-| Vector Database | Qdrant |
-| Embeddings | Jina AI |
-| Retrieval | Semantic Reranking |
-| Guardrails | NeMo Guardrails |
-| Observability | LangSmith, RAGAS |
-| Caching | Redis |
-
-🔗 [Code](https://github.com/ayush12dubeypro/Production-Grade-Advanced-Rag)
-<br/>
-#### 🌍 Safari – Intelligent AI Travel Assistant
-
-AI travel assistant for itinerary generation, trip optimization, and personalized recommendations, powered by RAG.
-
-[![View Repository](https://img.shields.io/badge/View%20Repository-7DD3FC?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ayush12dubeypro/safara-tourism)
-
-| Layer | Technology |
-|---|---|
-| AI Framework | LangChain |
-| Retrieval | RAG + Vector Database |
-| Safety | Safety Scoring, Anomaly Detection |
-| Offline Support | Offline SOS |
-| Planning | Intelligent Trip Planning |
-
-🔗 [Code](https://github.com/ayush12dubeypro/safara-tourism)
-<br/>
-
-### 📊 Online Course Analysis Dashboard
-
-Interactive Power BI dashboard for analyzing online course data using Power BI, Power Query, and DAX. The dashboard provides insights into course categories, ratings, duration, skills, and learner engagement through dynamic visualizations.
-
-[![View Repository](https://img.shields.io/badge/View%20Repository-7D3FCF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayush12dubeypro/Online-Course-Analysis)
-
-| Layer | Technology |
-|--------|------------|
-| Dashboard | Power BI |
-| Data Transformation | Power Query (M) |
-| Analytics | DAX |
-| Data Source | Microsoft Excel |
-| Visualizations | KPI Cards, Charts, Slicers |
-| Insights | Course Ratings, Duration, Skills, Categories |
-
-📂 **Repository:**  
-[Online-Course-Analysis](https://github.com/ayush12dubeypro/Online-Course-Analysis)
 
 ---
 
