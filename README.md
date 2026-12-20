@@ -67,7 +67,104 @@
 | Maharashtra State Board | Secondary School Certificate | **82.40%** | 2020 – 2021 |
 
 ---
+## 🚀 Featured Projects
 
+### 🧠 Enterprise-Grade Agentic RAG Platform
+
+Production-grade Agentic RAG platform designed for intelligent enterprise document retrieval, semantic search and reliable AI-generated responses.
+
+**Key Impact**
+
+- Reduced retrieval candidates by **66.7% (15 to 5)** using Qdrant vector search and Jina AI semantic reranking.
+- Validated retrieval robustness against **90% noisy data** using LangGraph, LangChain and FastAPI.
+- Implemented **6-metric RAGAS evaluation**, NeMo Guardrails, Redis caching and LangSmith observability.
+
+| Layer | Technology |
+|---|---|
+| Agent Orchestration | LangGraph, LangChain |
+| API Layer | FastAPI |
+| Vector Database | Qdrant |
+| Embeddings | Jina AI |
+| Retrieval | Semantic Search and Reranking |
+| AI Safety | NeMo Guardrails |
+| Observability | LangSmith |
+| Evaluation | RAGAS |
+| Caching | Redis |
+
+[![View Repository](https://img.shields.io/badge/View%20Repository-7DD3FC?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ayush12dubeypro/Production-Grade-Advanced-Rag)
+
+---
+
+### 🌍 Safari – Intelligent AI Travel Assistant
+
+AI-powered travel assistant combining personalized trip planning, intelligent risk monitoring and automated emergency assistance.
+
+**Key Impact**
+
+- Achieved a reported **93% improvement in emergency response time** through automated risk detection and SOS escalation.
+- Integrated **4 safety capabilities**, including risk scoring, anomaly detection, offline SOS and trip planning.
+- Automated personalized itinerary generation using LLMs, LangChain and Retrieval-Augmented Generation.
+
+| Layer | Technology |
+|---|---|
+| AI Framework | LangChain |
+| Generative AI | LLMs |
+| Retrieval | RAG and Vector Database |
+| Safety | Risk Scoring and Anomaly Detection |
+| Emergency Support | Offline SOS |
+| Planning | Intelligent Trip Planning |
+
+[![View Repository](https://img.shields.io/badge/View%20Repository-7DD3FC?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ayush12dubeypro/safara-tourism)
+
+---
+
+### 📊 Online Course Analysis Dashboard
+
+Interactive business intelligence dashboard for analyzing online course performance, skill demand and learner preferences.
+
+**Key Impact**
+
+- Enabled performance analysis across **4 key dimensions** using Power BI, Power Query and DAX.
+- Automated data transformation and KPI reporting to streamline business intelligence workflows.
+- Developed interactive dashboards for course performance, skill demand and learner preference analysis.
+
+| Layer | Technology |
+|---|---|
+| Dashboard | Power BI |
+| Data Transformation | Power Query |
+| Analytics | DAX |
+| Data Source | Microsoft Excel |
+| Visualization | KPI Cards, Charts and Slicers |
+
+[![View Repository](https://img.shields.io/badge/View%20Repository-7DD3FC?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ayush12dubeypro/Online-Course-Analysis)
+
+---
+
+## 🔬 Research & Publications
+
+My research interests include Artificial Intelligence, Intelligent Systems, Agentic AI, Large Language Models and AI-driven real-world applications.
+
+### 📚 Journal Publications
+
+| Certificate | Publication Details |
+|:---:|---|
+| <a href="./assets/research/travelease-ijariie.png"><img src="./assets/research/travelease-ijariie.png" width="150" alt="Journal Publication Certificate"/></a> | **TRAVELEASE: An Intelligent Travel Security and Risk Monitoring System** <br><br> **Journal:** International Journal of Advance Research and Innovative Ideas in Education (IJARIIE) <br> **Volume:** 12, Issue 5, 2026 <br> **Paper ID:** 28899 <br> **ISSN:** 2395-4396 <br><br> **Description:** Research on intelligent travel security, automated risk monitoring and AI-driven emergency assistance. |
+
+### 🎤 International Conference Presentations
+
+| Certificate | Research Details |
+|:---:|---|
+| <a href="./assets/travelease-icicn2026.png"><img src="./assets/travelease-icicn2026.png" width="150" alt="Conference Certificate"/></a> | **TRAVELEASE – International Research Paper Presentation** <br><br> **Conference:** IC-ICN 2026 International Conference <br> **Year:** 2026 <br><br> **Description:** Presented research focused on intelligent travel security, risk monitoring and AI-powered safety solutions. |
+
+### 🖼️ Research Poster Presentations
+
+| Certificate | Research Details |
+|:---:|---|
+| <a href="./assets/techconnect25-iitb.png"><img src="./assets/techconnect25-iitb.png" width="150" alt="Research Poster Certificate"/></a> | **Research Poster Presentation** <br><br> **Institution:** Indian Institute of Technology Bombay (IIT Bombay) <br> **Event:** TechConnect'25 <br> **Year:** 2025 <br><br> Presented research work through a technical poster at IIT Bombay TechConnect. |
+
+*Click any certificate thumbnail to view the full certificate.*
+
+---
 
 ### 🏅 Achievements & Certifications
 
